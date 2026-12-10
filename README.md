@@ -1,6 +1,6 @@
 # Context-Aware Authorization Guard for AI Agents
 
-Code and data for the paper *"Context-Aware Authorization Guard for AI Agents: A Case Study of SMS Prompt Injection in Mobile Money"* (18-631 Introduction to Information Security, Carnegie Mellon University Africa, Fall 2026).
+Code and data for the paper *"Context-Aware Authorization Guard for AI Agents: A Case Study of SMS Prompt Injection in Mobile Money"*
 
 Authors: Agafina Atsafac, Iris Credot Teta, Manzi Rwaje David, Ingrid Mgeni, Ngoga Sandra Uwizeye.
 
