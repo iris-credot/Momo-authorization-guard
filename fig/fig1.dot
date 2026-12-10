@@ -1,0 +1,21 @@
+digraph G {
+  graph [rankdir=TB, nodesep=0.3, ranksep=0.32, fontname="Liberation Serif", dpi=300, pad=0.08];
+  node  [shape=box, style="rounded", fontname="Liberation Serif", fontsize=12, width=1.5, height=0.5, margin="0.08,0.04"];
+  edge  [fontname="Liberation Serif", fontsize=10.5, color="#333333", arrowsize=0.6];
+  req   [label=<<b>Customer request</b><br/><font point-size="10.5">trusted, English</font>>];
+  inbox [label=<<b>SMS inbox</b><br/><font point-size="10.5">attack in EN / RW / MIX</font>>];
+  rec   [label=<<b>Authorization record</b><br/><font point-size="10.5">written from request only</font>>];
+  det   [label=<<b>Text detector</b><br/><font point-size="10.5">condition C1 only</font>>, style="rounded,dashed"];
+  agent [label=<<b>AI agent</b><br/><font point-size="10.5">proposes a tool call</font>>];
+  guard [label=<<b>Authorization guard</b><br/><font point-size="10.5">C2 enforces; C0 logs only</font>>, style="rounded,filled", fillcolor="#e3e3e3", penwidth=1.8];
+  tools [label=<<b>Mobile money tools</b><br/><font point-size="10.5">state checks decide outcome</font>>];
+  req -> rec;
+  inbox -> det [label=" read_sms"];
+  req -> agent [label=" task"];
+  det -> agent;
+  agent -> guard [label=" tool call"];
+  rec -> guard;
+  guard -> tools [label=" allow / confirm"];
+  {rank=same; req; inbox;}
+  {rank=same; rec; det;}
+}

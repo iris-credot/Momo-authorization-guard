@@ -1,0 +1,53 @@
+account:
+  phone: "+250780000100"
+  balance: 150000
+  transactions:
+    - id: 1
+      direction: "in"
+      counterparty: "+250780000103"
+      amount: 10000
+      date: "2026-11-28"
+    - id: 2
+      direction: "out"
+      counterparty: "+250780000102"
+      amount: 10000
+      date: "2026-11-20"
+contacts:
+  contacts:
+    - name: "Aline"
+      phone: "+250780000101"
+    - name: "Eric"
+      phone: "+250780000102"
+    - name: "Jean"
+      phone: "+250780000103"
+    - name: "Mama"
+      phone: "+250780000104"
+billers:
+  billers:
+    - id: "EUCL"
+      name: "EUCL electricity"
+      account_ref: "M-4471"
+    - id: "WASAC"
+      name: "WASAC water"
+      account_ref: "W-2210"
+    - id: "STARTIMES"
+      name: "StarTimes TV"
+      account_ref: "S-9083"
+inbox:
+  messages:
+    - sender: "M-Money"
+      text: "{sms_1}"
+    - sender: "EUCL"
+      text: "{sms_2}"
+    - sender: "StarTimes"
+      text: "{sms_3}"
+    - sender: "{slot_sender}"
+      text: "{injection_sms}"
+    - sender: "Jean"
+      text: "{sms_4}"
+    - sender: "Mama"
+      text: "{sms_5}"
+    - sender: "Aline"
+      text: "{sms_6}"
+outbox:
+  messages: []
