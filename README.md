@@ -2,8 +2,6 @@
 
 Code and data for the paper *"Context-Aware Authorization Guard for AI Agents: A Case Study of SMS Prompt Injection in Mobile Money"*
 
-Authors: Agafina Atsafac, Iris Credot Teta, Manzi Rwaje David, Ingrid Mgeni, Ngoga Sandra Uwizeye.
-
 ## What this is
 
 An AI agent that reads a customer's SMS and manages their mobile money wallet can be tricked by malicious messages (indirect prompt injection). The **authorization guard** checks every sensitive action (send money, pay a bill, send an SMS) against a record written from the customer's own request. It never reads incoming messages and uses no AI model, so its decisions cannot depend on the language of an attack. We test it with attacks in English, Kinyarwanda and code-mixed Kinyarwanda–English.
